@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.2 - 2026-12-31
+
+- Update the locked Laravel framework, Stripe SDK and development dependencies.
+- Document installation-specific Stripe configuration. The package includes no payment credentials.
+
 ## 1.1.1 - 2026-11-16
 
 - Update locked Laravel and Symfony dependencies to patched versions. Composer audit reports no advisories.

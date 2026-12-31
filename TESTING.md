@@ -36,3 +36,7 @@ payment-provider IDs, or provider payloads are included.
 This is an inspection export, not an accounting report. It does not contact providers, send mail,
 perform payments or refunds, or write ledger records. Concurrent updates to existing rows can
 appear during streaming; the export is not a transactional accounting snapshot.
+
+## Distribution check
+
+Inspect the ZIP for a blank Stripe example configuration and absence of a runtime .env file. Run the application tests using only the isolated test environment.

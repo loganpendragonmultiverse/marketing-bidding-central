@@ -32,11 +32,15 @@ php artisan serve --host=127.0.0.1
 
 Open http://127.0.0.1:8000. Payments are disabled. Configure an administrator with `php artisan marketplace:admin`, then sign in at `/admin/login`.
 
+### Connect your own Stripe account
+
+Set `STRIPE_SECRET` to the secret key for your own Stripe account and `STRIPE_WEBHOOK_SECRET` to the signing secret for the webhook endpoint you registered for this installation. Store both in the private server environment. Keep the example file blank and payment gates closed until you have configured your installation. Rebuild cached configuration after changing environment settings. The distributor has no access to your account or proceeds.
+
 For a production server, follow [INSTALLATION.md](INSTALLATION.md) and [the operator guide](docs/OPERATOR-GUIDE.md). Point the server at **public/**; never expose the project root. The built-in development server is for local review only.
 
 ## Download
 
-[Marketing Bidding Central 1.1.1 release](https://github.com/loganpendragonmultiverse/marketing-bidding-central/releases/tag/v1.1.1) contains a source ZIP and SHA256SUMS. Install locked dependencies with Composer. Runtime data, accounts, secrets and dependencies are not bundled.
+[Marketing Bidding Central 1.1.2 release](https://github.com/loganpendragonmultiverse/marketing-bidding-central/releases/tag/v1.1.2) contains a source ZIP and SHA256SUMS. Install locked dependencies with Composer. Runtime data, accounts, secrets and dependencies are not bundled.
 
 ## Privacy and safety
 
