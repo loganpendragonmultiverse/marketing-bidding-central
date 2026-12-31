@@ -42,3 +42,7 @@ payment-provider IDs, or provider payloads are included.
 This is an inspection export, not an accounting report. It does not contact providers, send mail,
 perform payments or refunds, or write ledger records. Concurrent updates to existing rows can
 appear during streaming; the export is not a transactional accounting snapshot.
+
+## 1.1.2
+
+Use the locked payment SDK and the existing services configuration. Keep the account key and the endpoint signing secret independent and out of release files.
